@@ -33,5 +33,6 @@ The above command would update all items that are in the database.
 
 Options:
 -a, -all
-Will update all items in the database regardless of the individual items passed if this option is supplied
+Will update all items in the database regardless of the individual items 
+passed if this option is supplied
 ```
