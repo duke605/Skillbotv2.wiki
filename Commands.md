@@ -27,10 +27,10 @@ The skill the recipe is for.
 Any extra cost the recipe might have from items that are not tradable but buyable from a shop like cleansing crystals.
 
 -i, --input OPTIONAL 
-A list of inputs for the recipe if there are any. Format: <itemName|itemId>:<quantity>
+A list of inputs for the recipe if there are any. Format: \<itemName|itemId\>:\<quantity\>
 
 -o, --output OPTIONAL LIST<STRING>
-A list of outputs for the recipe if there are any. Format <itemName|itemId>:<quantity>
+A list of outputs for the recipe if there are any. Format \<itemName|itemId\>:\<quantity\>
 `
 #### Remove
 ```
