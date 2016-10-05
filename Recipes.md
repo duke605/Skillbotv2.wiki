@@ -44,7 +44,7 @@ Format: <itemName|itemId>:<quantity>
 A list of outputs for the recipe if there are any. 
 Format <itemName|itemId>:<quantity>
 ```
-#### Remove
+## Remove
 ```
 Usage:
 !recipe remove <recipeId|"latest">
@@ -57,7 +57,7 @@ Example:
 
 The above command would remove the latest recipe made by you.
 ```
-#### Search
+## Search
 ```
 Usage:
 !recipe search [-s|--skill=<skill>] [-L|--level] [-u|--username<username>] 
