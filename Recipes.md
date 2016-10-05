@@ -17,7 +17,7 @@ that renders 130 experience, requires level 81 Crafting, and needs 2
 soft clay to produce one Decorated cooking urn (nr)
 
 Options:
-`-n, --name REQUIRED STRING
+-n, --name REQUIRED STRING
 The name of the recipe, Usually named after the output or the input if 
 there is no output.`
 
