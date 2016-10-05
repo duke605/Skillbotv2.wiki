@@ -1,7 +1,7 @@
 ### Recipe
 #### Add
 ` !recipe add [-n|--name=<name>] [-e|--exp=<exp>] [-l|--level=<level>] [-u|--units=<units>] [-s|--skill=<skill>] [-E|--extra=<extra>] [-i|--input=<input...>] [-o|--output=<output...>]`
-```
+
 == Description ==
 Adds a recipe that can be used by people looking for training methods.
 
@@ -31,7 +31,7 @@ A list of inputs for the recipe if there are any. Format: <itemName|itemId>:<qua
 
 -o, --output OPTIONAL LIST<STRING>
 A list of outputs for the recipe if there are any. Format <itemName|itemId>:<quantity>
-```
+`
 #### Remove
 ```
 !recipe remove <recipeId|"latest">
