@@ -1,3 +1,7 @@
-|Commands|
-|--------|
-|[Recipes](Recipes)<br>[Portables](Portables)<br>[Items](Items)<br>[About](About)<br>[Imagify](Imagify)<br>[Clean](Clean)|
+**Commands**
+- [Recipes](Recipes)
+- [Portables](Portables)
+- [Items](Items)
+- [About](About)
+- [Imagify](Imagify)
+- [Clean](Clean)|
