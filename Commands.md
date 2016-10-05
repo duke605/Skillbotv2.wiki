@@ -38,11 +38,11 @@ buyable from a shop like cleansing crystals.
 
 -i, --input OPTIONAL 
 A list of inputs for the recipe if there are any. 
-Format: \<itemName|itemId\>:\<quantity\>
+Format: <itemName|itemId>:<quantity>
 
 -o, --output OPTIONAL LIST<STRING>
 A list of outputs for the recipe if there are any. 
-Format \<itemName|itemId\>:\<quantity\>
+Format <itemName|itemId>:<quantity>
 ```
 #### Remove
 ```
@@ -59,7 +59,8 @@ The above command would remove the latest recipe made by you.
 #### Search
 ```
 == Usage ==
-!recipe search [-s|--skill=<skill>] [-L|--level] [-u|--username<username>] [-i|--image] [-p|--page=<page>] [-l|-limit=<limit>] [-o|--order]
+!recipe search [-s|--skill=<skill>] [-L|--level] [-u|--username<username>] 
+[-i|--image] [-p|--page=<page>] [-l|-limit=<limit>] [-o|--order]
 
 == Description ==
 Searches recipes for the given skill that you are able to do.
@@ -67,7 +68,9 @@ Searches recipes for the given skill that you are able to do.
 == Example ==
 !recipe search -s=Woodcutting -u=duke605 -o=Fast cheap -l=120
 
-The above command would list recipes for woodcutting that the user "duke605" could do at their current level and order the results by how fast they would get him to 120 and them by the cheapest methods.
+The above command would list recipes for woodcutting that the user "duke605" 
+could do at their current level and order the results by how fast they would 
+get him to 120 and them by the cheapest methods.
 
 == Options ==
 -s, --skill REQUIRED SKILL
@@ -80,13 +83,15 @@ The level you wish to achieve in the given skill.
 Your in game name.
 
 -i, --image OPTIONAL BOOL
-Whether or not you want the results to output as an image or ASCII table. (Good for mobile users)
+Whether or not you want the results to output as an image or ASCII table. 
+(Good for mobile users)
 
 -p, --page OPTIONAL INT [page >= 1]
 The page of results to show.
 
 -l, --limit OPTIONAL INT [limit >= 1]
-The amount of results you wish to be returned for 1 page. Changing this value wil change the number of pages there are.
+The amount of results you wish to be returned for 1 page. Changing this 
+value will change the number of pages there are.
 
 -o, --order OPTIONAL ORDER... [Fast, Slow, Cheap, Expensive, Name, Level]
 How the results will be ordered.
