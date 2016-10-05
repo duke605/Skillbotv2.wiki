@@ -1,13 +1,14 @@
 #### Add
 ```
+Usage:
 !recipe add [-n|--name=<name>] [-e|--exp=<exp>] [-l|--level=<level>] 
 [-u|--units=<units>] [-s|--skill=<skill>] [-E|--extra=<extra>]
 [-i|--input=<input...>] [-o|--output=<output...>]
 
-== Description ==
+Description:
 Adds a recipe that can be used by people looking for training methods.
 
-== Example ==
+Example:
 !recipe add -n="Decorated cooking urn (nr)" -e=130 -l=81 -s=Crafting
 -u=630 -i="Soft clay:2" -o="Decorated cooking urn (nr)"
 
@@ -15,7 +16,7 @@ The above command would add a recipe called "Decorated cooking urn (nr)"
 that renders 130 experience, requires level 81 Crafting, and needs 2 
 soft clay to produce one Decorated cooking urn (nr)"
 
-== Options ==
+Options:
 `-n, --name REQUIRED STRING
 The name of the recipe, Usually named after the output or the input if 
 there is no output.`
@@ -45,33 +46,34 @@ Format <itemName|itemId>:<quantity>
 ```
 #### Remove
 ```
+Usage:
 !recipe remove <recipeId|"latest">
 
-== Description ==
+Description:
 Removes a recipe.
 
-== Example ==
+Example:
 !recipe remove latest
 
 The above command would remove the latest recipe made by you.
 ```
 #### Search
 ```
-== Usage ==
+Usage:
 !recipe search [-s|--skill=<skill>] [-L|--level] [-u|--username<username>] 
 [-i|--image] [-p|--page=<page>] [-l|-limit=<limit>] [-o|--order]
 
-== Description ==
+Description:
 Searches recipes for the given skill that you are able to do.
 
-== Example ==
+Example
 !recipe search -s=Woodcutting -u=duke605 -o=Fast cheap -l=120
 
 The above command would list recipes for woodcutting that the user "duke605" 
 could do at their current level and order the results by how fast they would 
 get him to 120 and them by the cheapest methods.
 
-== Options ==
+Options:
 -s, --skill REQUIRED SKILL
 The skill you are looking for recipes for.
 
