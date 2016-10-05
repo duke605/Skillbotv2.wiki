@@ -66,7 +66,7 @@ Usage:
 Description:
 Searches recipes for the given skill that you are able to do.
 
-Example
+Example:
 !recipe search -s=Woodcutting -u=duke605 -o=Fast cheap -l=120
 
 The above command would list recipes for woodcutting that the user "duke605" 
