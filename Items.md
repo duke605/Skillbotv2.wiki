@@ -18,3 +18,20 @@ The above command would add would add the following items to the DB
     - Superior ancient mace (32090)
     - Bone
 ```
+## Update
+```
+Usage:
+!item update <itemName|itemId...> [-a|--all]
+
+Description:
+Updates item prices in the database.
+
+Example:
+!item update --all
+
+The above command would update all items that are in the database.
+
+Options:
+-a, -all
+Will update all items in the database regardless of the individual items passed if this option is supplied
+```
