@@ -32,7 +32,7 @@ Example:
 The above command would update all items that are in the database.
 
 Options:
--a, -all
+-a, -all OPTIONAL BOOL
 Will update all items in the database regardless of the individual items 
 passed if this option is supplied
 ```
