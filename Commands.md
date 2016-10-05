@@ -1,6 +1,6 @@
 ### Recipe
 #### Add
-` !recipe add [-n|--name=<name>] [-e|--exp=<exp>] [-l|--level=<level>] [-u|--units=<units>] [-s|--skill=<skill>] [-E|--extra=<extra>] [-i|--input=<input...>] [-o|--output=<output...>]
+` !recipe add [-n|--name=<name>] [-e|--exp=<exp>] [-l|--level=<level>] [-u|--units=<units>] [-s|--skill=<skill>] [-E|--extra=<extra>] [-i|--input=<input...>] [-o|--output=<output...>]`
 
 == Description ==
 Adds a recipe that can be used by people looking for training methods.
@@ -11,8 +11,8 @@ Adds a recipe that can be used by people looking for training methods.
 The above command would add a recipe called "Decorated cooking urn (nr)" that renders 130 experience, requires level 81 Crafting, and needs 2 soft clay to produce one Decorated cooking urn (nr)"
 
 == Options ==
--n, --name REQUIRED STRING
-The name of the recipe, Usually named after the output or the input if there is no output.
+`-n, --name REQUIRED STRING
+The name of the recipe, Usually named after the output or the input if there is no output.`
 
 -e, --exp REQUIRED DOUBLE [exp >= 1]
 The amount of experience given by completing the recipe once.
