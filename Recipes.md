@@ -14,7 +14,7 @@ Example:
 
 The above command would add a recipe called "Decorated cooking urn (nr)"
 that renders 130 experience, requires level 81 Crafting, and needs 2 
-soft clay to produce one Decorated cooking urn (nr)"
+soft clay to produce one Decorated cooking urn (nr)
 
 Options:
 `-n, --name REQUIRED STRING
