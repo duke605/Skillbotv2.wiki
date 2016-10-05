@@ -1,4 +1,4 @@
-#### Add
+## Add
 ```
 Usage:
 !recipe add [-n|--name=<name>] [-e|--exp=<exp>] [-l|--level=<level>] 
