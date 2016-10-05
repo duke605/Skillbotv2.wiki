@@ -1,6 +1,6 @@
 ### Recipe
 #### Add
-` !recipe add [-n|--name=<name>] [-e|--exp=<exp>] [-l|--level=<level>] [-u|--units=<units>] [-s|--skill=<skill>] [-E|--extra=<extra>] [-i|--input=<input...>] [-o|--output=<output...>]`
+    !recipe add [-n|--name=<name>] [-e|--exp=<exp>] [-l|--level=<level>] [-u|--units=<units>] [-s|--skill=<skill>] [-E|--extra=<extra>] [-i|--input=<input...>] [-o|--output=<output...>]
 
 == Description ==
 Adds a recipe that can be used by people looking for training methods.
