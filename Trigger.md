@@ -1,8 +1,9 @@
 **Permissions:** `Admin`
 ```
 Usage:
-!use
+!trigger <trigger>
 
 Description:
-Allows commands to by used the channel this command was used in.
+Changes the prefix trigger to the one passed. The prefix trigger is the character 
+in front of commands.
 ```
