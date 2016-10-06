@@ -1,4 +1,4 @@
-**Aliases:** `recipe`, `recipes`
+**Aliases:** `item`, `items`
 
 ## Add
 ```
