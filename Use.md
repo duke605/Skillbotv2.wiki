@@ -2,8 +2,12 @@
 
 ```
 Usage:
-!use
+!use [-r|--revoke]
 
 Description:
-Allows commands to by used the channel this command was used in.
+Allows or restricts the ability to use commands in the channel this command was used in.
+
+Options:
+-r, --revoke OPTIONAL BOOL
+Revokes the ability to use commands in the channel the command was used in.
 ```
