@@ -1,3 +1,5 @@
+**Aliases:** `portables`, `portable`
+
 ```
 Usage:
 !portables <type>
