@@ -1,5 +1,5 @@
-**[Commands](Commands)**
-- **[Recipes](Recipes)**
+-**[Commands](Commands)**
+-- **[Recipes](Recipes)**
 - **[Portables](Portables)**
 - **[Items](Items)**
 - **[About](About)**
