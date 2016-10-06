@@ -6,4 +6,4 @@
  - **[Imagify](Imagify)**
  - **[Clean](Clean)**
  - **[Online](Online)**
- - **[News](News)
+ - **[News](News)**
