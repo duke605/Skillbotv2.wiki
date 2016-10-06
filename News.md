@@ -10,8 +10,8 @@ Gets the latest news articles from Runescape.
 Example:
 !news -o th c
 
-The above command would get the latest news articles only for the "Treasure Hunter" 
-and "Community" categories.
+The above command would get the latest news articles only for the 
+"Treasure Hunter" and "Community" categories.
 
 Options:
 -o, --only OPTIONAL CATEGORY
