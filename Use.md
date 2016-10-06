@@ -6,7 +6,7 @@ Usage:
 
 Description:
 Allows or restricts the ability to use commands in the channel this command was
- used in.
+used in.
 
 Options:
 -r, --revoke OPTIONAL BOOL
