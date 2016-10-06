@@ -1,3 +1,5 @@
+**Aliases:** `clean`, `clear`
+
 ```
 Usage:
 !clean
