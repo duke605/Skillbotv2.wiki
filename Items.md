@@ -1,3 +1,5 @@
+**Aliases:** `recipe`, `recipes`
+
 ## Add
 ```
 Usage:
