@@ -7,3 +7,7 @@
 - [Clean](Clean)
 - [Online](Online)
 - [News](News)
+- [Price](Price)
+- [Trigger](Trigger)
+- [Use](Use)
+- [Treasure Trails](Treasure Trails)
