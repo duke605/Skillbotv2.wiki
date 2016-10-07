@@ -10,3 +10,4 @@
  - **[Price](Price)**
  - **[Trigger](Trigger)**
  - **[Use](Use)**
+ - **[Treasure Trails](Treasure Trails)**
