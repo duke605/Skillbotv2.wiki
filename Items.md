@@ -18,7 +18,7 @@ The above command would add would add the following items to the DB
     - Big bones
     - Oak logs
     - Superior ancient mace (32090)
-    - Bone
+    - Bones
 ```
 ## Update
 ```
