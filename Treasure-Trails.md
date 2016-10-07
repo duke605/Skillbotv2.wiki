@@ -10,6 +10,9 @@ Looks for a clue with the given coordinates
 
 Example:
 !tt coord 00.31S 17.43E
+
+Format:
+<degrees>.<minutes><cardinal direction as a single character>
 ```
 
 ## Anagrams
