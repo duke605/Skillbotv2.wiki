@@ -12,7 +12,7 @@ Adds a recipe that can be used by people looking for training methods.
 
 Example:
 !recipe add -n="Decorated cooking urn (nr)" -e=130 -l=81 -s=Crafting
--u=630 -i="Soft clay:2" -o="Decorated cooking urn (nr)"
+-u=630 -i="Soft clay:2" -o="Decorated cooking urn (nr):1"
 
 The above command would add a recipe called "Decorated cooking urn (nr)"
 that renders 130 experience, requires level 81 Crafting, and needs 2 
